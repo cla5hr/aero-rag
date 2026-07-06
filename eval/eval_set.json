@@ -1,0 +1,23 @@
+{
+  "description": "Retrieval evaluation set. Each question lists the corpus document(s) that contain the answer. Used to measure Hit@k, MRR, and Recall@k.",
+  "questions": [
+    {"question": "What is specific impulse and what does it measure?", "relevant_sources": ["specific_impulse.md"]},
+    {"question": "How does a de Laval nozzle accelerate exhaust gases to supersonic speeds?", "relevant_sources": ["de_laval_nozzle.md"]},
+    {"question": "What is the Tsiolkovsky rocket equation?", "relevant_sources": ["tsiolkovsky_rocket_equation.md"]},
+    {"question": "Why do rockets use multiple stages instead of a single stage?", "relevant_sources": ["multistage_rocket.md"]},
+    {"question": "What are the advantages and disadvantages of solid-propellant rockets?", "relevant_sources": ["solid_propellant_rocket.md"]},
+    {"question": "How does a liquid-propellant rocket engine work?", "relevant_sources": ["liquid_propellant_rocket.md", "rocket_engine.md"]},
+    {"question": "What is the Reynolds number and what does it physically represent?", "relevant_sources": ["reynolds_number.md"]},
+    {"question": "What is computational fluid dynamics used for?", "relevant_sources": ["computational_fluid_dynamics.md"]},
+    {"question": "How does a turbofan engine generate thrust?", "relevant_sources": ["turbofan.md"]},
+    {"question": "What is thrust in the context of propulsion?", "relevant_sources": ["thrust.md"]},
+    {"question": "What types of rocket propellant are commonly used?", "relevant_sources": ["rocket_propellant.md"]},
+    {"question": "What is a launch vehicle?", "relevant_sources": ["launch_vehicle.md"]},
+    {"question": "What chemical process is combustion?", "relevant_sources": ["combustion.md"]},
+    {"question": "What is a Hohmann transfer orbit?", "relevant_sources": ["orbital_mechanics.md"]},
+    {"question": "What is the bypass ratio of a turbofan engine?", "relevant_sources": ["turbofan.md"]},
+    {"question": "How is rocket thrust related to mass flow rate and exhaust velocity?", "relevant_sources": ["rocket_engine.md", "thrust.md"]},
+    {"question": "What determines the optimal expansion ratio of a rocket nozzle?", "relevant_sources": ["de_laval_nozzle.md", "rocket_engine.md", "nozzle.md"]},
+    {"question": "What is the role of an oxidizer in combustion?", "relevant_sources": ["combustion.md", "rocket_propellant.md"]}
+  ]
+}
